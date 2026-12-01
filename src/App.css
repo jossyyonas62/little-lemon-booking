@@ -1,0 +1,235 @@
+:root {
+  --primary-green: #495e57;
+  --primary-yellow: #f4ce14;
+  --secondary-peach: #ee9972;
+  --light-bg: #edefee;
+  --dark-text: #333333;
+  --white: #ffffff;
+  --error-red: #c62828;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--dark-text);
+  background-color: var(--light-bg);
+  line-height: 1.6;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header & Navigation */
+.site-header {
+  background-color: var(--white);
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 1.5rem;
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--primary-green);
+  letter-spacing: 0.05em;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--dark-text);
+  font-weight: 600;
+}
+
+.nav-list a:hover {
+  color: var(--primary-green);
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 3rem 1.5rem;
+}
+
+.hero-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  color: var(--primary-yellow);
+  font-size: 2.5rem;
+}
+
+.hero-location {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.hero-description {
+  max-width: 540px;
+  margin-bottom: 1.5rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--primary-yellow);
+  color: var(--dark-text);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Booking Form & Confirmation */
+main {
+  flex: 1;
+}
+
+.booking-section {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+.booking-form,
+.confirmation-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.booking-form h2,
+.confirmation-card h2 {
+  color: var(--primary-green);
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.15rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid var(--primary-green);
+  border-color: var(--primary-green);
+}
+
+.error-message {
+  color: var(--error-red);
+  font-size: 0.875rem;
+  margin-top: 0.3rem;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: var(--primary-yellow);
+  color: var(--dark-text);
+  border: none;
+  padding: 0.85rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.submit-btn:disabled {
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+.confirmation-details {
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  background-color: var(--light-bg);
+  border-radius: 8px;
+}
+
+.confirmation-details li {
+  margin-bottom: 0.4rem;
+}
+
+/* About & Footer */
+.about-section {
+  max-width: 960px;
+  margin: 2rem auto 3rem;
+  padding: 0 1.5rem;
+}
+
+.about-section h2 {
+  color: var(--primary-green);
+  margin-bottom: 0.5rem;
+}
+
+.site-footer {
+  background-color: var(--primary-green);
+  color: var(--white);
+  text-align: center;
+  padding: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .booking-form,
+  .confirmation-card {
+    padding: 1.25rem;
+  }
+}
